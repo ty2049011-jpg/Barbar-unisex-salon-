@@ -53,6 +53,7 @@ label{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
 .err{color:#b3261e;font-size:.8rem;min-height:1em}
 #ok{display:none;border:1px solid var(--gold);padding:20px;text-align:center;max-width:560px;margin:auto}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wafab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:#25d366;color:#fff;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 footer{background:var(--ink);color:#bbb;padding:44px 20px calc(24px + env(safe-area-inset-bottom,0px));font-size:.9rem}
 footer .in{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px}
 footer a{color:#bbb;display:block;text-decoration:none;margin:4px 0}footer h4{color:var(--gold);margin:0 0 8px;font-weight:500;letter-spacing:.1em}
@@ -74,7 +75,7 @@ footer a{color:#bbb;display:block;text-decoration:none;margin:4px 0}footer h4{co
 <p>Open daily, 9 AM – 8 PM.</p></div></div></section>
 
 <section id="services" class="fade"><span class="eyebrow">What We Do</span><h2>Our Services</h2>
-<p class="sub">Service list is shown for review. Availability to be confirmed with the salon before launch.</p>
+<p class="sub">Hair, beauty, grooming and bridal services for men and women.</p>
 <div class="tabs" id="tabs" role="tablist"></div><div class="grid" id="svc"></div></section>
 
 <section id="gallery" class="fade"><span class="eyebrow">Gallery</span><h2>Premium Gallery</h2><p class="sub">A look inside our salon and our work.</p>
@@ -90,7 +91,7 @@ footer a{color:#bbb;display:block;text-decoration:none;margin:4px 0}footer h4{co
 <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=BARBER+UNISEX+SALON+Keshav+Nagar+Civil+Lines+Jaipur">Read Google Reviews</a></div></div></section>
 
 <section id="offers" class="fade"><span class="eyebrow">Offers</span><h2>Special Offers</h2>
-<div class="card" style="text-align:center;padding:40px"><h3>Current offers coming soon</h3><p>Ask the salon about seasonal and pre-bridal packages.</p><a href="#book">Enquire →</a></div></section>
+<div class="card" style="text-align:center;padding:40px"><h3>Pre-Bridal &amp; Seasonal Packages</h3><p>Planning a wedding or a special day? Ask us about our packages and current offers.</p><a href="#book">Enquire now →</a></div></section>
 
 <section id="book" class="fade"><span class="eyebrow">Appointments</span><h2>Book an Appointment</h2>
 <p class="sub">Your request is sent to the salon on WhatsApp. It is not confirmed until the salon approves it.</p>
@@ -113,9 +114,10 @@ footer a{color:#bbb;display:block;text-decoration:none;margin:4px 0}footer h4{co
 <footer><div class="in"><div><a class="logo" href="#home">BARBER <b>·</b> SALON</a><p>Premium hair, beauty and grooming in Jaipur.</p></div>
 <div><h4>Quick Links</h4><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#book">Book</a></div>
 <div><h4>Contact</h4><a href="tel:+919680952469">+91 9680952469</a><span>Civil Lines, Jaipur 302006</span></div>
-<div><h4>Social</h4><span>Links to be added</span></div></div>
+<div><h4>Connect</h4><a target="_blank" rel="noopener" href="https://wa.me/919680952469">WhatsApp</a><a href="tel:+919680952469">Call us</a></div></div>
 <p style="text-align:center;margin-top:30px;opacity:.6">© 2026 BARBER UNISEX SALON. All rights reserved.</p></footer>
 
+<a class="wafab" href="https://wa.me/919680952469" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
 <script>
 const S={"Men’s":["Haircut","Beard Styling","Beard Trim","Shaving","Hair Wash","Hair Styling"],"Women’s":["Haircut","Hair Styling","Hair Coloring","Hair Smoothening","Keratin Treatment","Hair Spa"],"Beauty":["Facial","Hydra Facial","Skin Care","Waxing","Threading","Manicure","Pedicure","Nail Extensions"],"Special":["Bridal Makeup","Party Makeup","Hair Botox","Hair Treatment","Pre-Bridal Packages"]};
 const $=i=>document.getElementById(i);
